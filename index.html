@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>TaskFlow</h1>
+            <p>Organise your day, one task at a time.</p>
+        </header>
+
+        <form id="task-form">
+
+            <input
+                id="task-input"
+                type="text"
+                placeholder="What do you need to do?"
+                maxlength="120"
+                required
+            >
+
+            <button type="submit">Add Task</button>
+
+        </form>
+
+        <section class="tasks">
+
+            <h2>Your Tasks</h2>
+
+            <div class="filters">
+                <button class="filter active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter" data-filter="active">
+                    Active
+                </button>
+
+                <button class="filter" data-filter="completed">
+                    Completed
+                </button>
+            </div>
+
+            <button id="clear-completed">
+                Clear completed
+            </button>
+
+<ul id="task-list"></ul>
+
+            <p id="empty-state">
+                No tasks yet. Add your first task!
+            </p>
+
+            <p id="task-count">0 tasks remaining</p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
